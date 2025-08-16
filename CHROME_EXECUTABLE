@@ -1,0 +1,2 @@
+CHROME_EXECUTABLE=/opt/homebrew/bin/chromium
+export CHROME_EXECUTABLE  
